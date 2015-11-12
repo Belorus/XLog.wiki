@@ -31,10 +31,10 @@ Example of output:
 
 Example of init logic
 
-`private static void InitLogger()`
-`{`
-    `var formatter = new LineFormatter();`
-    `var logConfig = new LogConfig(formatter);`
-    `logConfig.AddTarget(LogLevel.Trace, LogLevel.Fatal, new SyncFileTarget(@”I:\Log.log”));`
-    `LogManager.Init(logConfig);`
-`}`
+`private static void InitLogger()
+{
+    var formatter = new LineFormatter();
+    var logConfig = new LogConfig(formatter);
+    logConfig.AddTarget(LogLevel.Trace, LogLevel.Fatal, new SyncFileTarget(@”I:\Log.log”));
+    LogManager.Init(logConfig);
+}`
