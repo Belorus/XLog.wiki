@@ -8,7 +8,7 @@ So we outlined few goals for a perfect logging library:
 * Minimal footprint on IOS IPA size
 * Very fast with minimal possible amount of memory allocations
 * No dependencies except for .NET
-* Support of WP8, X6. amarin, UWP
+* Support of WP8, Xamarin, UWP
 * Support categories
 
 My colleague Oleg Ilyin wrote an implementation that satisfied those goals, which i optimized a little bit and uploaded to github.
