@@ -22,19 +22,19 @@ My colleague Oleg Ilyin wrote an implementation that satisfied those goals, whic
 
 Example of logging:
 
-`for (int i = 0; i < 100000; i++)`
-    `Log.Info(“Hello world!”);`
+for (int i = 0; i < 100000; i++)
+    Log.Info(“Hello world!”);
 
 Example of output:
 
-`16:18:17:439|INFO|1|MainController|Hello world!`
+16:18:17:439|INFO|1|MainController|Hello world!
 
 Example of init logic
 
-`private static void InitLogger()
+private static void InitLogger()
 {
     var formatter = new LineFormatter();
     var logConfig = new LogConfig(formatter);
     logConfig.AddTarget(LogLevel.Trace, LogLevel.Fatal, new SyncFileTarget(@”I:\Log.log”));
     LogManager.Init(logConfig);
-}`
+}
