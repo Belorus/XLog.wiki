@@ -14,8 +14,7 @@ My colleague Oleg Ilyin wrote an implementation that satisfied those goals, whic
 * We have a library that has ~200 lines of code according to Visual Studio metrics.
 * NET dll size is ~20kb, IOS binary footprint is <50kb for ARMv7+ARM64.
 * Logging one message to file produces 2 memory allocations, which is much less that NLog/MetroLog do, and is 5-10 times faster in terms of CPU time than MetroLog
-1 for log Entry class
-1 for final output string
+
 
 Example of logging:
 
