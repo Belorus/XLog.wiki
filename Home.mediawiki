@@ -21,7 +21,6 @@ Example of logging:
 
  private static readonly Logger Log = LogManager.Default.GetLogger("ClassName");
  // ....
- 
  for (int i = 0; i < 100000; i++)
      Log.Info(“Hello world!”);
 
@@ -35,6 +34,7 @@ Example of init logic
  {
      var formatter = new LineFormatter();
      var logConfig = new LogConfig(formatter);
-     logConfig.AddTarget(LogLevel.Trace, LogLevel.Fatal, new SyncFileTarget(@”I:\Log.log”));
+     var target = new SyncFileTarget(@”D:\Log.log”);
+     logConfig.AddTarget(LogLevel.Trace, LogLevel.Fatal, target);
      LogManager.Init(logConfig);
  }
