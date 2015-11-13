@@ -19,6 +19,9 @@ My colleague Oleg Ilyin wrote an implementation that satisfied those goals, whic
 
 Example of logging:
 
+ private static readonly Logger Log = LogManager.Default.GetLogger("ThisClassName");
+ // ....
+
  for (int i = 0; i < 100000; i++)
      Log.Info(“Hello world!”);
 
