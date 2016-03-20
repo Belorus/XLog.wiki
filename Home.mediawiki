@@ -13,8 +13,9 @@ So we outlined few goals for a perfect logging library:
 My colleague Oleg Ilyin wrote an implementation that satisfied those goals, which i optimized to reach acceptable performance and uploaded to github.
 * We have a library that has ~200 lines of code according to Visual Studio metrics.
 * NET dll size is ~20kb, IOS binary footprint is less than 50kb for ARMv7+ARM64.
-* Logging one message to file produces 1 memory allocation, which is much less that NLogs 25, and is ~30 times faster in terms of CPU time (FileTarget, Console app sample).
+* Logging one message to file produces 1 memory allocation, which is much less that NLogs 25, and is ~35 times faster in terms of CPU time (FileTarget, Console app sample).
 
+1,000,000 records are written to file in 300ms using XLog and 11,200 using NLog
 
 Example of logging:
 
