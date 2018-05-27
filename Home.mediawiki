@@ -1,4 +1,9 @@
-XLog - Minimalistic logging PCL library for (.NET, WP8, UWP, Xamarin iOS, Xamarin Android)
+XLog - Minimalistic logging PCL library for (.NET 4.5+, WP8, UWP, Xamarin iOS, Xamarin Android, Xamarin Mac)
+
+**To install PCL library to .net standard project please add following line to your .csproj:**
+```
+    <PackageTargetFallback>$(PackageTargetFallback);portable-net45+win+wp80+MonoAndroid10+xamarinios10+MonoTouch10</PackageTargetFallback>
+```
 
 In the last project i participate in, we have all logic in PCL libraries (78 profile). 1.5 years ago there was only one PCL logger – MetroLog. It was partially copied from log4net/NLog and contained too much async/await logic (mostly IO related), which is too expensive for mobile devices, especially if app performs very detailed logging as our app does.
 
