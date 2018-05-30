@@ -41,7 +41,7 @@ Example of init logic
  {
      var formatter = new LineFormatter();
      var logConfig = new LogConfig(formatter);
-     var target = new SyncFileTarget(@”D:\Log.log”);
+     var target = new SyncFileTarget(@"D:\Log.log");
      logConfig.AddTarget(LogLevel.Trace, LogLevel.Fatal, target);
      LogManager.Init(logConfig);
  }
